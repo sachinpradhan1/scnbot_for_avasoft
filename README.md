@@ -1,4 +1,3 @@
-# scnbot_for_avasoft
 # 🔍 scnbot_for_avasoft
 
 A personalized n8n-powered chatbot that answers questions about:
